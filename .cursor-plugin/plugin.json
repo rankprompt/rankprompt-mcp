@@ -1,0 +1,24 @@
+{
+  "name": "rankprompt",
+  "version": "1.0.0",
+  "description": "See how AI assistants mention and cite your brand, and fix what they miss.",
+  "author": {
+    "name": "RankPrompt, Inc.",
+    "email": "support@rankprompt.com"
+  },
+  "homepage": "https://rankprompt.com/mcp/",
+  "repository": "https://github.com/rankprompt/rankprompt-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai-visibility",
+    "ai-search",
+    "brand-monitoring",
+    "citations",
+    "competitors",
+    "seo",
+    "aeo",
+    "geo",
+    "reports"
+  ],
+  "logo": "assets/logo.svg"
+}

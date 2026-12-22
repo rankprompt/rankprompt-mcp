@@ -1,0 +1,10 @@
+{
+  "name": "rankprompt",
+  "version": "1.0.0",
+  "description": "See how AI assistants mention and cite your brand, and fix what they miss.",
+  "mcpServers": {
+    "rankprompt": {
+      "httpUrl": "https://mcp.rankprompt.com/directory/mcp"
+    }
+  }
+}
