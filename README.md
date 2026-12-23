@@ -1,5 +1,7 @@
 # Rank Prompt
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=rankprompt&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.rankprompt.com%2Fdirectory%2Fmcp%22%7D)
+
 Rank Prompt shows how AI assistants mention and cite your brand, and turns what they miss into a list of work. This
 plugin connects your AI tool to your Rank Prompt account, so you can ask about your reports in plain words and act on
 the answers.
@@ -24,6 +26,7 @@ You need a Rank Prompt account. You can create one at https://app.rankprompt.com
 | Claude Code | Run `/mcp`, choose `rankprompt` and sign in. |
 | Cursor and Grok Build | Open the MCP settings, find `rankprompt` and sign in. |
 | Gemini CLI | Run `/mcp auth rankprompt` and sign in. |
+| Kiro | Use the Add to Kiro button above, then sign in when Kiro asks. |
 
 Your browser opens Rank Prompt, where you see the access requested and approve it. There is no key to copy.
 
@@ -37,6 +40,18 @@ To connect Claude Code without the plugin:
 
 ```sh
 claude mcp add --transport http rankprompt https://mcp.rankprompt.com/directory/mcp
+```
+
+To connect Kiro by hand, add this to `~/.kiro/settings/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "rankprompt": {
+      "url": "https://mcp.rankprompt.com/directory/mcp"
+    }
+  }
+}
 ```
 
 Any other app that takes a remote MCP server (Streamable HTTP, OAuth) connects with the address alone:
