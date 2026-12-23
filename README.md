@@ -1,5 +1,7 @@
 # Rank Prompt
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rankprompt-rankprompt-mcp-93ea7deb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rankprompt-rankprompt-mcp-93ea7deb)
+
 [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=rankprompt&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.rankprompt.com%2Fdirectory%2Fmcp%22%7D)
 
 Rank Prompt shows how AI assistants mention and cite your brand, and turns what they miss into a list of work. This
