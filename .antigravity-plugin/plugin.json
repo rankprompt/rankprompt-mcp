@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "rankprompt",
+  "displayName": "Rank Prompt",
+  "version": "1.0.0",
+  "description": "See how AI assistants such as ChatGPT, Gemini and Perplexity mention and cite your brand, who they name instead, and what to fix first.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "How visible is my brand in its latest report, and on which AI platforms is it weakest?",
+    "Which competitors do AI answers name more often than my brand?",
+    "What should I fix first on my website?"
+  ],
+  "author": {
+    "name": "RankPrompt, Inc.",
+    "email": "support@rankprompt.com",
+    "url": "https://rankprompt.com"
+  },
+  "homepage": "https://rankprompt.com/docs/v1/mcp/",
+  "repository": "https://github.com/rankprompt/rankprompt-mcp",
+  "license": "MIT",
+  "keywords": ["ai-visibility", "ai-search", "brand-monitoring", "citations", "competitors", "seo", "aeo", "geo", "reports"]
+}

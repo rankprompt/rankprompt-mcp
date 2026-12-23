@@ -26,6 +26,7 @@ You need a Rank Prompt account. You can create one at https://app.rankprompt.com
 | Claude Code | Run `/mcp`, choose `rankprompt` and sign in. |
 | Cursor and Grok Build | Open the MCP settings, find `rankprompt` and sign in. |
 | Gemini CLI | Run `/mcp auth rankprompt` and sign in. |
+| Antigravity | Sign in when your browser opens. |
 | Kiro | Use the Add to Kiro button above, then sign in when Kiro asks. |
 
 Your browser opens Rank Prompt, where you see the access requested and approve it. There is no key to copy.
@@ -34,6 +35,12 @@ Gemini CLI installs it from this repository:
 
 ```sh
 gemini extensions install https://github.com/rankprompt/rankprompt-mcp
+```
+
+The Antigravity CLI does too:
+
+```sh
+agy plugin install https://github.com/rankprompt/rankprompt-mcp
 ```
 
 To connect Claude Code without the plugin:
