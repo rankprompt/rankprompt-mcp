@@ -1,12 +1,10 @@
 # Rank Prompt
 
-[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=rankprompt&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.rankprompt.com%2Fdirectory%2Fmcp%22%7D)
+Rank Prompt tracks your brand's visibility in AI answers: how often AI assistants mention and cite you, which
+competitors they name, and what to fix first. This plugin connects your AI tool to your Rank Prompt account, so you can
+ask about your reports in plain words and act on the answers.
 
-Rank Prompt shows how AI assistants mention and cite your brand, and turns what they miss into a list of work. This
-plugin connects your AI tool to your Rank Prompt account, so you can ask about your reports in plain words and act on
-the answers.
-
-It covers answers from ChatGPT, Google AI Overviews, Perplexity, Gemini, Microsoft Copilot, Meta AI, Grok, DeepSeek and
+It covers answers from ChatGPT, Google AI Mode, Perplexity, Gemini, Microsoft Copilot, Meta AI, Grok, DeepSeek and
 Claude. What you see depends on the platforms your reports use.
 
 ## What you can ask
@@ -14,55 +12,22 @@ Claude. What you see depends on the platforms your reports use.
 - How visible is my brand in its latest report, and on which AI platforms is it weakest?
 - Which competitors do AI answers name more often than my brand?
 - Which websites do AI answers cite the most in my market?
-- What should I fix first on my website?
+- Which of my prompts gained or lost visibility over my last reports?
+- Check my pricing page for search and AI readiness, and tell me the cost first.
+- Turn my latest report into tasks and show me the top three.
 - Create a high priority task to add an FAQ to my pricing page.
 
 ## Connect
 
-You need a Rank Prompt account. You can create one at https://app.rankprompt.com.
+You need a Rank Prompt account, and a free one can connect. You can create one in
+[the Rank Prompt app](https://app.rankprompt.com).
 
-| App | After you install the plugin |
-| --- | --- |
-| Claude Code | Run `/mcp`, choose `rankprompt` and sign in. |
-| Cursor and Grok Build | Open the MCP settings, find `rankprompt` and sign in. |
-| Gemini CLI | Run `/mcp auth rankprompt` and sign in. |
-| Antigravity | Sign in when your browser opens. |
-| Kiro | Use the Add to Kiro button above, then sign in when Kiro asks. |
+Add Rank Prompt from the plugins or connectors of your AI tool. Your browser opens Rank Prompt, where you see the access
+requested and approve it.
 
-Your browser opens Rank Prompt, where you see the access requested and approve it. There is no key to copy.
-
-Gemini CLI installs it from this repository:
-
-```sh
-gemini extensions install https://github.com/rankprompt/rankprompt-mcp
-```
-
-The Antigravity CLI does too:
-
-```sh
-agy plugin install https://github.com/rankprompt/rankprompt-mcp
-```
-
-To connect Claude Code without the plugin:
-
-```sh
-claude mcp add --transport http rankprompt https://mcp.rankprompt.com/directory/mcp
-```
-
-To connect Kiro by hand, add this to `~/.kiro/settings/mcp.json`:
-
-```json
-{
-  "mcpServers": {
-    "rankprompt": {
-      "url": "https://mcp.rankprompt.com/directory/mcp"
-    }
-  }
-}
-```
-
-Any other app that takes a remote MCP server (Streamable HTTP, OAuth) connects with the address alone:
-`https://mcp.rankprompt.com/directory/mcp`
+The steps for each tool are in [the connection guide](https://rankprompt.com/docs/v1/mcp/). It covers Claude, Cursor,
+Grok Build, Gemini CLI, Antigravity and Kiro. Any other tool that takes a remote MCP server with OAuth connects with
+[this address](https://mcp.rankprompt.com/directory/mcp).
 
 ## What it reads
 
@@ -77,7 +42,8 @@ Analytics to Rank Prompt, it also reads that summary.
 - Creates and updates tasks, and turns a finished report into recommended tasks.
 - Checks public web pages for search and AI readiness.
 
-It does not sell credits or plans, publish content, send outreach emails or delete brands.
+Connected through the address above, it does not sell credits or plans, publish content, send outreach emails or delete
+brands.
 
 ## Credits
 
@@ -91,17 +57,17 @@ The plugin has no code of its own and runs nothing on your computer. It holds on
 Your app sends Rank Prompt the details of each action, such as the brand, the dates or the text of a task. The answer
 goes back to your app, whose own privacy terms apply there.
 
-- Privacy policy: https://rankprompt.com/privacy-policy/
-- Terms: https://rankprompt.com/terms/
+- [Privacy policy](https://rankprompt.com/privacy-policy/)
+- [Terms](https://rankprompt.com/terms/)
 
 ## Help
 
-- Documentation: https://rankprompt.com/docs/v1/mcp/
-- Help center: https://help.rankprompt.com/en
+- [Documentation](https://rankprompt.com/docs/v1/mcp/)
+- [Help center](https://help.rankprompt.com/en)
 - Support: support@rankprompt.com
 - Security reports: info@rankprompt.com
 
-If the connection stops working, sign in again from your app's MCP settings.
+If the connection stops working, sign in again from your AI tool.
 
 ## License
 
