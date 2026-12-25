@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "rankprompt",
   "displayName": "Rank Prompt",
-  "version": "1.0.0",
-  "description": "See how AI assistants such as ChatGPT, Gemini and Perplexity mention and cite your brand, who they name instead, and what to fix first.",
+  "version": "1.0.1",
+  "description": "AI visibility for your brand: see how ChatGPT, Gemini, Perplexity and other AI assistants mention and cite you, which competitors they name, and what to fix first.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "How visible is my brand in its latest report, and on which AI platforms is it weakest?",

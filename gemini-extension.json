@@ -1,7 +1,7 @@
 {
   "name": "rankprompt",
-  "version": "1.0.0",
-  "description": "See how AI assistants mention and cite your brand, and fix what they miss.",
+  "version": "1.0.1",
+  "description": "AI visibility for your brand: see how ChatGPT, Gemini, Perplexity and other AI assistants mention and cite you, which competitors they name, and what to fix first.",
   "mcpServers": {
     "rankprompt": {
       "httpUrl": "https://mcp.rankprompt.com/directory/mcp"
